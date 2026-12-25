@@ -33,30 +33,19 @@
 
 ## 精选项目
 
-| | 项目 | 简介 |
-| :---: | --- | --- |
-| 🚀 | **[shortlink](https://github.com/Redbiga/shortlink)** | SaaS 短链接系统 |
-| 💬 | **[WebSocket](https://github.com/Redbiga/WebSocket)** | Spring Boot + Vue 实现的 WebSocket 聊天室 |
-| 📝 | **[yuqueHexo](https://github.com/Redbiga/yuqueHexo)** | 导出语雀 Markdown 文档，自动部署到 Hexo |
-| 🕷️ | **[MediaCrawler](https://github.com/Redbiga/MediaCrawler)** | 多平台内容爬虫 |
+| 项目 | 简介 |
+| --- | --- |
+| **[yuqueHexo](https://github.com/Redbiga/yuqueHexo)** | `Python` · 导出语雀 Markdown 文档，自动部署到 Hexo |
+| **[SA4Weather-inquiry](https://github.com/Redbiga/SA4Weather-inquiry)** | `Java` · 软件体系结构实验：天气查询 |
+| **[SimpleProject](https://github.com/Redbiga/SimpleProject)** | `Java` · 把复杂的项目拆分为简单的项目 |
+| **[JAVAEE](https://github.com/Redbiga/JAVAEE)** | `Java` · JavaEE 课程学习资料与代码 |
 
 ## GitHub 数据
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Redbiga&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0A0F1E&title_color=E2E8F0&text_color=94A3B8&icon_color=22D3EE&ring_color=8B5CF6&locale=cn">
-    <img src="https://github-readme-stats.vercel.app/api?username=Redbiga&show_icons=true&include_all_commits=true&hide_border=true&bg_color=F8FAFF&title_color=0F172A&text_color=475569&icon_color=4F46E5&ring_color=7C3AED&locale=cn" width="47%" alt="GitHub Stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Redbiga&layout=compact&hide_border=true&bg_color=0A0F1E&title_color=E2E8F0&text_color=94A3B8&langs_count=8">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Redbiga&layout=compact&hide_border=true&bg_color=F8FAFF&title_color=0F172A&text_color=475569&langs_count=8" width="33%" alt="Top Languages">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Redbiga&background=0A0F1E&border=1E293B&stroke=334155&ring=8B5CF6&fire=FBBF24&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B&locale=zh">
-    <img src="https://streak-stats.demolab.com/?user=Redbiga&background=F8FAFF&border=CBD5E1&stroke=94A3B8&ring=4F46E5&fire=F59E0B&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0E7490&sideLabels=475569&dates=64748B&locale=zh" width="50%" alt="GitHub Streak">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Redbiga/Redbiga/main/assets/stats-dark.svg">
+    <img src="https://raw.githubusercontent.com/Redbiga/Redbiga/main/assets/stats-light.svg" width="100%" alt="GitHub 数据">
   </picture>
 </p>
 
