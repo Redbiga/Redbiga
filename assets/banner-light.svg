@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="山麋一笑 ShanMiYiXiao">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFF"/>
+      <stop offset="0.55" stop-color="#EAF0FB"/>
+      <stop offset="1" stop-color="#F3F6FD"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.26"/>
+      <stop offset="0.55" stop-color="#A78BFA" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dawn" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FCD34D"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <mask id="crescent">
+      <rect width="1200" height="300" fill="#fff"/>
+      <circle cx="1008" cy="94" r="47" fill="#000"/>
+    </mask>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <ellipse cx="985" cy="108" rx="300" ry="220" fill="url(#moonGlow)"/>
+  <ellipse cx="140" cy="280" rx="360" ry="180" fill="url(#dawn)"/>
+
+  <!-- stars -->
+  <g fill="#64748B">
+    <circle cx="60" cy="40" r="1.2" opacity="0.4"/>
+    <circle cx="120" cy="96" r="1" opacity="0.25"/>
+    <circle cx="190" cy="52" r="1.4" opacity="0.45"/>
+    <circle cx="260" cy="28" r="1" opacity="0.3"/>
+    <circle cx="320" cy="110" r="1.2" opacity="0.35"/>
+    <circle cx="390" cy="64" r="1" opacity="0.25"/>
+    <circle cx="450" cy="36" r="1.6" opacity="0.4"/>
+    <circle cx="520" cy="120" r="1" opacity="0.3"/>
+    <circle cx="590" cy="48" r="1.2" opacity="0.35"/>
+    <circle cx="650" cy="92" r="1" opacity="0.25"/>
+    <circle cx="710" cy="30" r="1.4" opacity="0.4"/>
+    <circle cx="770" cy="116" r="1" opacity="0.3"/>
+    <circle cx="830" cy="58" r="1.2" opacity="0.35"/>
+    <circle cx="880" cy="28" r="1" opacity="0.25"/>
+    <circle cx="930" cy="150" r="1" opacity="0.3"/>
+    <circle cx="1010" cy="36" r="1" opacity="0.25"/>
+    <circle cx="1050" cy="20" r="1.3" opacity="0.35"/>
+    <circle cx="1140" cy="180" r="1.2" opacity="0.35"/>
+    <circle cx="1160" cy="40" r="1.2" opacity="0.35"/>
+    <circle cx="540" cy="16" r="1" opacity="0.35"/>
+    <circle cx="400" cy="165" r="1" opacity="0.22"/>
+    <circle cx="860" cy="90" r="1.1" opacity="0.3"/>
+    <circle cx="1120" cy="130" r="1" opacity="0.25"/>
+  </g>
+
+  <!-- crescent moon -->
+  <circle cx="985" cy="108" r="52" fill="url(#moon)" mask="url(#crescent)"/>
+
+  <!-- antler constellation -->
+  <g fill="none" stroke="#4F46E5" stroke-opacity="0.42" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1092 168 L1086 142 L1074 116 L1066 88 L1064 60"/>
+    <path d="M1074 116 L1054 102 L1046 84"/>
+    <path d="M1066 88 L1050 74"/>
+    <path d="M1112 168 L1118 142 L1130 116 L1138 88 L1140 60"/>
+    <path d="M1130 116 L1150 102 L1158 84"/>
+    <path d="M1138 88 L1154 74"/>
+  </g>
+  <g fill="#D97706">
+    <circle cx="1092" cy="168" r="1.8" opacity="0.8"/>
+    <circle cx="1086" cy="142" r="1.8" opacity="0.8"/>
+    <circle cx="1074" cy="116" r="2" opacity="0.9"/>
+    <circle cx="1066" cy="88" r="1.8" opacity="0.8"/>
+    <circle cx="1064" cy="60" r="2.2" opacity="0.95"/>
+    <circle cx="1054" cy="102" r="1.6" opacity="0.75"/>
+    <circle cx="1046" cy="84" r="2" opacity="0.85"/>
+    <circle cx="1050" cy="74" r="1.6" opacity="0.75"/>
+    <circle cx="1112" cy="168" r="1.8" opacity="0.8"/>
+    <circle cx="1118" cy="142" r="1.8" opacity="0.8"/>
+    <circle cx="1130" cy="116" r="2" opacity="0.9"/>
+    <circle cx="1138" cy="88" r="1.8" opacity="0.8"/>
+    <circle cx="1140" cy="60" r="2.2" opacity="0.95"/>
+    <circle cx="1150" cy="102" r="1.6" opacity="0.75"/>
+    <circle cx="1158" cy="84" r="2" opacity="0.85"/>
+    <circle cx="1154" cy="74" r="1.6" opacity="0.75"/>
+  </g>
+
+  <!-- mountains -->
+  <path d="M0 270 L120 252 L240 262 L360 238 L470 258 L560 238 L660 252 L760 208 L860 236 L985 186 L1080 228 L1200 206 L1200 300 L0 300 Z" fill="#D7DFF6"/>
+  <path d="M0 286 L150 272 L280 284 L400 266 L540 282 L660 264 L800 280 L920 252 L1040 278 L1150 262 L1200 270 L1200 300 L0 300 Z" fill="#BCC8EC"/>
+  <path d="M0 300 L200 291 L360 299 L520 286 L680 297 L840 283 L1000 296 L1140 281 L1200 288 L1200 300 L0 300 Z" fill="#98ABE2"/>
+  <path d="M0 300 L200 291 L360 299 L520 286 L680 297 L840 283 L1000 296 L1140 281 L1200 288" fill="none" stroke="#4F46E5" stroke-opacity="0.3" stroke-width="1.2"/>
+
+  <!-- copy -->
+  <g font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,monospace">
+    <text x="72" y="74" font-size="13" letter-spacing="3.5" fill="#4F46E5">HELLO, WORLD</text>
+    <line x1="72" y1="86" x2="272" y2="86" stroke="#4F46E5" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+  <text x="70" y="150" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="66" font-weight="800" letter-spacing="4" fill="#0F172A">山麋一笑</text>
+  <text x="72" y="188" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="19" letter-spacing="0.5" fill="#334155">ShanMiYiXiao <tspan fill="#94A3B8">/</tspan> <tspan fill="#0E7490">@Redbiga</tspan></text>
+  <text x="72" y="222" font-family="'PingFang SC','Microsoft YaHei','Segoe UI',sans-serif" font-size="17" letter-spacing="1.2" fill="#64748B">From Chengdu · Love coding · Love anime</text>
+
+  <!-- frame -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="20" fill="none" stroke="#94A3B8" stroke-opacity="0.35"/>
+</svg>
