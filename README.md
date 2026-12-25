@@ -5,6 +5,8 @@
 </picture>
 
 <p align="center">
+  <a href="https://redbiga.github.io/"><img src="https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-redbiga.github.io-FBBF24?style=flat-square&logo=githubpages&logoColor=0A0F1E" alt="个人主页"></a>
+  <a href="https://redbiga.github.io/blog/"><img src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-redbiga.github.io%2Fblog-F59E0B?style=flat-square&logo=hexo&logoColor=white" alt="博客"></a>
   <a href="https://t.me/Shanmiyixiao"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:3106607759@qq.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/Redbiga"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
@@ -15,6 +17,7 @@
 - 🏫 在成都读书的一名学生，喜欢把学到的东西动手做成小项目
 - 🐍 爱写代码，日常折腾 **Java / Spring Boot** 与 **Python**，偶尔也写 **Vue**
 - 🎌 爱看动漫，也爱记录和分享
+- ✍️ 把学习笔记和踩过的坑写在 [山麋一笑の博客](https://redbiga.github.io/blog/)，已经攒了 124 篇
 - 📮 欢迎通过 [Telegram](https://t.me/Shanmiyixiao) 或 [邮件](mailto:3106607759@qq.com) 找我聊天
 
 ## 技术栈
